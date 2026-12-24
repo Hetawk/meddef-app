@@ -1,5 +1,7 @@
 # MedDef: Medical Defense Model Testing App
 
+![Preview of meddef-app](docs/preview.webp)
+
 A beautiful React Native application for testing the **MedDef (Medical Defense)** model - a novel adversarial-resilient medical imaging system with Defense-Aware Attention Mechanism (DAAM).
 
 **Developed by CI2P Laboratory**  
